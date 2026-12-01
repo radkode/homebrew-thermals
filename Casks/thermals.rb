@@ -1,6 +1,6 @@
 cask "thermals" do
-  version "0.6.0"
-  sha256 "80c116e73a1d5955b15d91d2dde2b13aec3b5bcfeb8040777a51ff9f75408895"
+  version "0.6.1"
+  sha256 "a576ec7c52e045b943d8b9de5bf73979194a8089aca326d27333f5a8d1e92369"
 
   url "https://github.com/radkode/homebrew-thermals/releases/download/v#{version}/Thermals-#{version}.zip"
   name "Thermals"
